@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Decision Intelligence Copilot
 
 A business intelligence platform that accepts CSV datasets, cleans and analyzes data, and uses GenAI to explain insights in plain English.
@@ -29,3 +30,6 @@ uvicorn app.main:app --reload
 - [ ] React frontend
 
 ---
+=======
+# decision-copilot
+>>>>>>> 2a5271eac7b757b0bee00f72b04d9df30ec23c2f
