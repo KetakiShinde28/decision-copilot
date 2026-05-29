@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment — never commit this
+backend/venv/
+
+# Environment variables — credentials live here, never commit
+.env
+*.env
+
+# Uploaded CSV files — data should never be in git
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
